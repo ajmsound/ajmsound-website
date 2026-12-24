@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>AJM Sound: studio and label</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="AJM Sound is a mastering and mixing studio and an independent record label in Amsterdam.">
+<style>
+@font-face{font-family:Anton;src:url(anton.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Archivo;src:url(archivo.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{color-scheme:dark;--black:#0c0a0b;--white:#f6f3f1;--red:#7d1826}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--black);color:var(--white);font:17px/1.6 Archivo,Helvetica,Arial,sans-serif;overflow-x:clip}
+h1,h2{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.08;margin:0 0 18px;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(32px,4.4vw,46px)}
+p{margin:0 0 16px;max-width:60ch}a{color:inherit;text-underline-offset:4px}img{display:block;width:100%}
+:focus-visible{outline:3px solid var(--white);outline-offset:3px}
+nav{position:sticky;top:0;z-index:2;background:var(--black);display:flex;align-items:center;justify-content:space-between;gap:16px;padding:8px max(16px,4vw)}
+nav img{width:92px}nav div{display:flex;gap:clamp(12px,3vw,32px)}
+nav div a{text-decoration:none;font-weight:600;line-height:44px}nav a:hover{text-decoration:underline}
+header{min-height:min(82vh,760px);display:flex;align-items:flex-end;padding:0 max(16px,4vw) clamp(28px,5vw,60px);background:linear-gradient(#0c0a0b00 35%,#0c0a0be8 88%),url(desk.jpg) 50% 30%/cover}
+header p{font-size:19px;margin:0}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
+.row>img{height:100%;min-height:340px;object-fit:cover}
+.row>div{padding:clamp(32px,6vw,88px) max(16px,4vw);align-self:center}
+.flip>img{order:2}
+#label{background:var(--red)}
+.big{font-size:22px;font-weight:700}
+#contact{background:var(--white);color:var(--black);padding:clamp(36px,6vw,80px) max(16px,4vw)}
+#contact>div{display:flex;flex-wrap:wrap;gap:28px 64px;align-items:center;max-width:1240px;margin:auto}
+#contact img{width:min(320px,100%)}#contact section{flex:1 1 320px}#contact p{margin:0 0 8px}
+.mail{font-size:clamp(19px,2.6vw,28px);font-weight:700;overflow-wrap:anywhere}
+footer{padding:18px max(16px,4vw);font-size:14px}footer p{margin:0}
+@media(max-width:760px){nav{gap:10px}nav div{gap:11px}.row{grid-template-columns:minmax(0,1fr)}.row>img{min-height:0;height:auto;aspect-ratio:16/10}.flip>img{order:0}header{min-height:68vh}nav img{width:56px}nav div a{font-size:14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<nav><a href="./" aria-label="AJM Sound, front page"><img src="logo-white.png" alt="AJM Sound"></a>
+<div><a href="#mastering">Mastering</a><a href="#mixing">Mixing</a><a href="#label">Label</a><a href="#about">About</a><a href="#contact">Contact</a></div></nav>
+<header id="top"><div><h1>Mastering, mixing and independent label</h1><p>AJM Sound, Amsterdam. Quality over quantity.</p></div></header>
+<main>
+<section class="row" id="mastering"><img src="mastering.jpg" alt="The mastering room, with two tall speakers in front of a wooden mosaic wall">
+<div><h2>Mastering</h2>
+<p>Vinyl, digital release or broadcast: our dedicated mastering room shows every detail of your mix and its potential issues. We make the corrections and enhancements it needs, and we don’t stop until it is ready to publish.</p>
+<p>We believe in preserving depth and dynamics while achieving a big, three-dimensional sound. We work closely with you, and help you improve the mix itself where we can.</p></div></section>
+<section class="row flip" id="mixing"><img src="mixing.jpg" alt="The mixing desk with studio monitors in front of a red curtain">
+<div><h2>Mixing</h2>
+<p>A clear, deep and organic mix, with emotion at the center of everything. We keep the essence of the composition and the performance, and only enhance it in a conscious way.</p>
+<p>Jazz, reggae, hip hop or rock, the goal is the same: listeners should feel they’re witnessing an amazing rendition of a great song.</p></div></section>
+<section class="row" id="label"><img src="label.jpg" alt="The studio, with the mixing desk, monitors and guitars in front of a red curtain">
+<div><h2>The label</h2>
+<p class="big">Under construction</p>
+<p>AJM Sound is also an independent record label. We’re building this part of the site now, and our artists and releases will have their place here.</p>
+<p>First up: <a href="https://www.culturatres.com">Cultura Tres</a>. More to come.</p></div></section>
+<section class="row flip" id="about"><img src="guitars.jpg" alt="A row of electric guitars beside the studio monitors">
+<div><h2>About the studio</h2>
+<p>AJM Sound is run by <a href="https://alondono.com">Alejandro Londoño Montoya</a>, an engineer with more than 18 years of experience. Former clients include Universal Music Group, EA Sports FIFA Games, Sepultura and AMC Networks.</p>
+<p>He has taught audio for over a decade, and lectures in Audio Post Production for the BA Music Technology of the University of West London.</p>
+<p>The studio is set up to work remotely with musicians, producers and film makers from all over the world.</p></div></section>
+</main>
+<section id="contact"><div><img src="logo.png" alt="AJM Sound"><section><h2>Tell us about your project</h2>
+<p><a class="mail" href="mailto:ajmsoundteam@gmail.com">ajmsoundteam@gmail.com</a></p>
+<p>Instagram: <a href="https://www.instagram.com/ajm.sound/">@ajm.sound</a></p></section></div></section>
+<footer><p>© 2026 AJM Sound.</p></footer>
+</body></html>
